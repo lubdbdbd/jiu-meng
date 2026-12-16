@@ -1,0 +1,15 @@
+[旧梦](../../README.md) › [散装白日梦](../README.md)
+
+# 五笔语
+
+原文：《旧梦.pdf》 · 第 266–270 页
+
+## 章节目录
+
+- [五笔语必修一 敬语句式及其词汇](01%20%E4%BA%94%E7%AC%94%E8%AF%AD%E5%BF%85%E4%BF%AE%E4%B8%80%20%E6%95%AC%E8%AF%AD%E5%8F%A5%E5%BC%8F%E5%8F%8A%E5%85%B6%E8%AF%8D%E6%B1%87/README.md)
+
+- [五笔语必修二 二句式及其词汇](02%20%E4%BA%94%E7%AC%94%E8%AF%AD%E5%BF%85%E4%BF%AE%E4%BA%8C%20%E4%BA%8C%E5%8F%A5%E5%BC%8F%E5%8F%8A%E5%85%B6%E8%AF%8D%E6%B1%87/README.md)
+
+---
+
+[← 《游客须知》](../07%20%E6%B8%B8%E8%BD%AE/01%20%E3%80%8A%E6%B8%B8%E5%AE%A2%E9%A1%BB%E7%9F%A5%E3%80%8B.md)　·　[总目录](../../README.md)　·　[五笔语必修一 敬语句式及其词汇 →](01%20%E4%BA%94%E7%AC%94%E8%AF%AD%E5%BF%85%E4%BF%AE%E4%B8%80%20%E6%95%AC%E8%AF%AD%E5%8F%A5%E5%BC%8F%E5%8F%8A%E5%85%B6%E8%AF%8D%E6%B1%87/README.md)

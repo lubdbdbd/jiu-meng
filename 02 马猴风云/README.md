@@ -1,0 +1,31 @@
+[旧梦](../README.md)
+
+# 马猴风云
+
+原文：《旧梦.pdf》 · 第 1–104 页
+
+## 章节目录
+
+- [马猴风云一](01%20%E9%A9%AC%E7%8C%B4%E9%A3%8E%E4%BA%91%E4%B8%80/README.md)
+
+- [马猴风云二](02%20%E9%A9%AC%E7%8C%B4%E9%A3%8E%E4%BA%91%E4%BA%8C/README.md)
+
+- [甘苏鲁的鸽笼三](03%20%E7%94%98%E8%8B%8F%E9%B2%81%E7%9A%84%E9%B8%BD%E7%AC%BC%E4%B8%89/README.md)
+
+- [铪堡](04%20%E9%93%AA%E5%A0%A1.md)
+
+- [甘苏鲁的鸽笼四](05%20%E7%94%98%E8%8B%8F%E9%B2%81%E7%9A%84%E9%B8%BD%E7%AC%BC%E5%9B%9B/README.md)
+
+- [甘苏鲁的鸽笼五](06%20%E7%94%98%E8%8B%8F%E9%B2%81%E7%9A%84%E9%B8%BD%E7%AC%BC%E4%BA%94/README.md)
+
+- [魔法师家族](07%20%E9%AD%94%E6%B3%95%E5%B8%88%E5%AE%B6%E6%97%8F/README.md)
+
+- [十二孤睾传](08%20%E5%8D%81%E4%BA%8C%E5%AD%A4%E7%9D%BE%E4%BC%A0/README.md)
+
+- [乐正七年](09%20%E4%B9%90%E6%AD%A3%E4%B8%83%E5%B9%B4/README.md)
+
+- [马猴风云 七海](10%20%E9%A9%AC%E7%8C%B4%E9%A3%8E%E4%BA%91%20%E4%B8%83%E6%B5%B7/README.md)
+
+---
+
+[← 少女四海游记](../01%20%E5%B0%91%E5%A5%B3%E5%9B%9B%E6%B5%B7%E6%B8%B8%E8%AE%B0/README.md)　·　[总目录](../README.md)　·　[马猴风云一 →](01%20%E9%A9%AC%E7%8C%B4%E9%A3%8E%E4%BA%91%E4%B8%80/README.md)

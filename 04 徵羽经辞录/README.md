@@ -1,0 +1,23 @@
+[旧梦](../README.md)
+
+# 徵羽经辞录
+
+原文：《旧梦.pdf》 · 第 179–235 页
+
+## 章节目录
+
+- [Aaqgualia](01%20Aaqgualia/README.md)
+
+- [徵羽经辞录一](02%20%E5%BE%B5%E7%BE%BD%E7%BB%8F%E8%BE%9E%E5%BD%95%E4%B8%80/README.md)
+
+- [徵羽经辞录 改](03%20%E5%BE%B5%E7%BE%BD%E7%BB%8F%E8%BE%9E%E5%BD%95%20%E6%94%B9/README.md)
+
+- [徵羽经辞录二 尊尼获加魔法学校](04%20%E5%BE%B5%E7%BE%BD%E7%BB%8F%E8%BE%9E%E5%BD%95%E4%BA%8C%20%E5%B0%8A%E5%B0%BC%E8%8E%B7%E5%8A%A0%E9%AD%94%E6%B3%95%E5%AD%A6%E6%A0%A1/README.md)
+
+- [徵羽经辞录 三](05%20%E5%BE%B5%E7%BE%BD%E7%BB%8F%E8%BE%9E%E5%BD%95%20%E4%B8%89/README.md)
+
+- [徵羽经辞录 江山图](06%20%E5%BE%B5%E7%BE%BD%E7%BB%8F%E8%BE%9E%E5%BD%95%20%E6%B1%9F%E5%B1%B1%E5%9B%BE/README.md)
+
+---
+
+[← 第四回合](../03%20%E8%A8%80%E5%92%8C%E9%A3%8E%E5%9C%9F%E5%BF%97/06%20%E3%80%8A%E8%A8%80%E5%92%8C%E9%A3%8E%E5%9C%9F%E5%BF%97%20%E5%8D%8E%E5%AE%89%E6%9C%9D%E3%80%8B/08%20%E6%96%B0%E9%97%BB/04%20%E7%AC%AC%E5%9B%9B%E5%9B%9E%E5%90%88.md)　·　[总目录](../README.md)　·　[Aaqgualia →](01%20Aaqgualia/README.md)
